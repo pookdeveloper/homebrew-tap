@@ -8,7 +8,7 @@ cask "hive-launcher" do
   homepage "https://github.com/pookdeveloper/hive-launcher"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "HiveLauncher.app"
 
