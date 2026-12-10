@@ -1,6 +1,6 @@
 cask "hive-launcher" do
-  version "0.3.0"
-  sha256 "c7b6f061cf35942e1ab2eeac4a08dce50431677f3f7230d86dfb25bef5e292a0"
+  version "0.3.1"
+  sha256 "d5cc4c8de0b3e3d976187356ef6260f0dc17eb4aaa4c8ed6c8dffee913628496"
 
   url "https://github.com/pookdeveloper/hive-launcher/releases/download/v#{version}/HiveLauncher-#{version}.zip"
   name "HiveLauncher"
